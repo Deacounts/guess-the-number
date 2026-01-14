@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guess the Number</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="glass-card">
+    <h1>🎯 Guess the Number</h1>
+    <p class="subtitle">Descubra o número secreto</p>
+
+    <form id="guessForm" class="input-area">
+      <input
+        id="guessInput"
+        type="number"
+        inputmode="numeric"
+        placeholder="1 - 100"
+        required
+      />
+      <button type="submit">Chutar</button>
+    </form>
+
+    <p id="message" class="message"></p>
+
+    <div class="footer">
+      <span>Tentativas: <strong id="attempts">0</strong></span>
+      <button id="resetBtn" class="reset">↻</button>
+    </div>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
