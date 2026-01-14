@@ -7,7 +7,7 @@ Este projeto foi desenvolvido com foco em **Clean Code**, **arquitetura modular*
 ---
 
 ## 🚀 Demonstração
-👉 (link será adicionado após a hospedagem)
+👉 (https://deacounts.github.io/guess-the-number/))
 
 ---
 
